@@ -1,6 +1,6 @@
-# Brick
+# Brick3310
 
-An Omarchy 4.6 theme modelled on the screens of early-2000s phones.
+An Omarchy theme modelled on the screens of the original 3310.
 
 ![preview.png](preview.png)
 
