@@ -1,0 +1,39 @@
+# Brick: olive-grey LCD glass with dark olive ink in steps. Omarchy 4.6 semantic keys.
+mode = "light"
+
+accent = "#131a0c"
+selection = "#bfcf9f"
+selection_foreground = "#0b1006"
+selection_background = "#bfcf9f"
+muted = "#2f3b20"
+
+background = "#a9ba89"
+dark_background = "#a3b483"
+darker_background = "#9dae7d"
+lighter_background = "#b4c495"
+
+foreground = "#161e0e"
+dark_foreground = "#27321a"
+light_foreground = "#131a0c"
+bright_foreground = "#0b1006"
+
+red = "#0b1006"
+yellow = "#222d17"
+orange = "#27331a"
+green = "#2c381d"
+cyan = "#313e21"
+blue = "#10170a"
+magenta = "#333f23"
+brown = "#29351b"
+
+bright_red = "#0b1006"
+bright_yellow = "#1d2713"
+bright_green = "#27321a"
+bright_cyan = "#2c381d"
+bright_blue = "#0d1308"
+bright_magenta = "#2f3b20"
+
+active_border_color = "#131a0c"
+active_tab_background = "#9dae7d"
+hyprland_active_border = "#131a0c"
+hyprland_inactive_border = "#4f5f38"
