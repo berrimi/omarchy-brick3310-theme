@@ -1,4 +1,5 @@
 # Brick3310
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/brick3310)
 
 An Omarchy theme modelled on the screens of the original 3310.
 
